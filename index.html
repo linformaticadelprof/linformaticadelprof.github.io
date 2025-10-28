@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockly HTML Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="blocklyDiv" style="height: 480px; width: 900px;"></div>
+
+    <textarea id="outputArea" readonly style="width: 590px; height: 100px;"></textarea>
+	
+	<button id="runButton" onclick="runCode()">Apri nel Browser</button>
+	<button id="downloadButton" onclick="downloadCode()">Scarica HTML</button>
+	
+    <script src="https://unpkg.com/blockly@9.0.0/blockly.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
